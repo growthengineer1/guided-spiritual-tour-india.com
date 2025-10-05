@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guided Spiritual Tours India | First Time Travelers Welcome</title>
+    <meta name="description" content="Safe, guided spiritual tours in India for first-time travelers. Expert guides, comfortable stays, authentic experiences. Yoga, meditation & cultural immersion.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600"><rect fill="%23ff9933" width="1200" height="600"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .cta-button:hover {
+            background: #e55a2b;
+        }
+
+        .trust-badges {
+            background: #f8f9fa;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .badges-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .badge-icon {
+            width: 40px;
+            height: 40px;
+            background: #ff9933;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 2.2em;
+            margin-bottom: 40px;
+            color: #2c3e50;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            color: #ff6b35;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+
+        .destinations {
+            background: #f8f9fa;
+        }
+
+        .dest-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .dest-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .dest-image {
+            height: 200px;
+            background: linear-gradient(135deg, #ff9933 0%, #138808 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        .dest-content {
+            padding: 20px;
+        }
+
+        .dest-content h3 {
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: #ff6b35;
+            margin-top: 15px;
+        }
+
+        .faq {
+            background: #f8f9fa;
+        }
+
+        .faq-item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #ff6b35;
+        }
+
+        .faq-item h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #ff9933 0%, #138808 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .form-container {
+            max-width: 500px;
+            margin: 30px auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .submit-button {
+            background: #ff6b35;
+            color: white;
+            padding: 15px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .submit-button:hover {
+            background: #e55a2b;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8em;
+            }
+            
+            .section h2 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <h1>Your First Spiritual Journey to India Made Simple</h1>
+        <p>Guided tours designed for first-time travelers. Experience authentic ashrams, yoga retreats, and sacred sites with expert support every step of the way.</p>
+        <a href="#booking" class="cta-button">Plan Your Journey</a>
+    </section>
+
+    <section class="trust-badges">
+        <div class="badges-container">
+            <div class="badge">
+                <div class="badge-icon">✓</div>
+                <span><strong>Expert English-Speaking Guides</strong></span>
+            </div>
+            <div class="badge">
+                <div class="badge-icon">★</div>
+                <span><strong>500+ Happy Travelers</strong></span>
+            </div>
+            <div class="badge">
+                <div class="badge-icon">🛡</div>
+                <span><strong>Safe & Comfortable Stays</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Perfect for First-Time Spiritual Seekers</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>No Experience Needed</h3>
+                <p>Whether you've never meditated or practiced yoga before, our programs welcome complete beginners with patience and care.</p>
+            </div>
+            <div class="feature-card">
+                <h3>All Logistics Handled</h3>
+                <p>From visa guidance to transport, accommodation, and cultural preparation - we take care of everything so you can focus on your journey.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Safe Solo Travel</h3>
+                <p>Small groups, vetted accommodations, and 24/7 support ensure a secure experience for solo travelers, especially women.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Authentic Yet Comfortable</h3>
+                <p>Experience genuine ashram life and spiritual practices without sacrificing comfort. Clean facilities, western-friendly food options available.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Cultural Guidance</h3>
+                <p>Learn proper etiquette, dress codes, and customs before you arrive. Our guides help you navigate India's spiritual culture respectfully.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Flexible Itineraries</h3>
+                <p>Choose from weekend retreats to month-long journeys. We customize based on your interests, budget, and spiritual goals.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section destinations">
+        <h2>Sacred Destinations We Cover</h2>
+        <div class="dest-grid">
+            <div class="dest-card">
+                <div class="dest-image">ॐ</div>
+                <div class="dest-content">
+                    <h3>Rishikesh</h3>
+                    <p>Yoga capital of the world. Peaceful ashrams along the Ganges, beginner-friendly meditation centers.</p>
+                </div>
+            </div>
+            <div class="dest-card">
+                <div class="dest-image">🕉</div>
+                <div class="dest-content">
+                    <h3>Varanasi</h3>
+                    <p>Ancient spiritual heart of India. Witness sacred rituals, guided temple tours with cultural context.</p>
+                </div>
+            </div>
+            <div class="dest-card">
+                <div class="dest-image">☸</div>
+                <div class="dest-content">
+                    <h3>Dharamsala</h3>
+                    <p>Tibetan Buddhist sanctuary. Learn meditation from monks, peaceful mountain retreats.</p>
+                </div>
+            </div>
+            <div class="dest-card">
+                <div class="dest-image">🪷</div>
+                <div class="dest-content">
+                    <h3>Kerala</h3>
+                    <p>Ayurvedic healing paradise. Wellness retreats, meditation, traditional treatments in serene settings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>What First-Time Travelers Say</h2>
+        <div class="testimonial">
+            <p>"I was nervous about traveling to India alone, but the guided tour made everything seamless. The ashram stay in Rishikesh changed my life, and I felt safe the entire time."</p>
+            <div class="testimonial-author">- Sarah M., USA (First-time visitor)</div>
+        </div>
+        <div class="testimonial">
+            <p>"As a complete yoga beginner, I wasn't sure what to expect. The instructors were patient, the group was supportive, and having everything organized meant I could just focus on the experience."</p>
+            <div class="testimonial-author">- James R., UK (Solo traveler)</div>
+        </div>
+    </section>
+
+    <section class="section faq">
+        <h2>Common Questions from First-Timers</h2>
+        <div class="faq-item">
+            <h3>Do I need yoga or meditation experience?</h3>
+            <p>Not at all. Our programs are designed for beginners. We start with basics and progress at a comfortable pace.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Is it safe for solo female travelers?</h3>
+            <p>Yes. We provide vetted accommodations, small group settings, and 24/7 guide support. Many of our travelers are solo women who had wonderful, safe experiences.</p>
+        </div>
+        <div class="faq-item">
+            <h3>What's included in the tour package?</h3>
+            <p>Accommodation, all spiritual activities, guide services, airport transfers, and most meals. We handle visa guidance, cultural preparation, and provide detailed packing lists.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How long should I plan for my first visit?</h3>
+            <p>We recommend 7-14 days for first-timers. This allows proper acclimatization and meaningful experiences without feeling rushed.</p>
+        </div>
+    </section>
+
+    <section class="cta-section" id="booking">
+        <h2>Begin Your Spiritual Journey to India</h2>
+        <p style="font-size: 1.1em; margin-bottom: 30px;">Get a free personalized itinerary based on your interests and travel dates</p>
+        <div class="form-container">
+            <div class="form-group">
+                <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="form-group">
+                <select required>
+                    <option value="">Interested In...</option>
+                    <option>Yoga Retreat</option>
+                    <option>Meditation & Mindfulness</option>
+                    <option>Ashram Experience</option>
+                    <option>Temple & Cultural Tour</option>
+                    <option>Ayurveda & Healing</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <select required>
+                    <option value="">Travel Timeline</option>
+                    <option>Next 1-3 months</option>
+                    <option>3-6 months</option>
+                    <option>6-12 months</option>
+                    <option>Just researching</option>
+                </select>
+            </div>
+            <button class="submit-button" onclick="alert('Thank you! We will contact you within 24 hours with your personalized itinerary.')">Get Free Itinerary</button>
+        </div>
+    </section>
+</body>
+</html>
